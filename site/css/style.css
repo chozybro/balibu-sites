@@ -340,6 +340,7 @@ dialog::backdrop{background:rgba(35,35,35,.62)}
   .scene{position:absolute;right:max(80px,calc((100vw - 1120px)/2 + 20px));bottom:40px;margin:0}
   .scene .frame{width:190px}
   .scene .bubble{font-size:17px;max-width:260px}
+  .ch-head:has(.scene) .ch-title{max-width:calc(100% - 500px);font-size:clamp(56px,6.2vw,96px);overflow-wrap:normal}
   .dishes{margin:0 auto;padding:18px 24px 48px;display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
   .dishes>li:nth-last-child(2):nth-child(odd){border-bottom:0}
   .dish{grid-template-columns:150px minmax(0,1fr) auto;min-height:170px;gap:18px}
